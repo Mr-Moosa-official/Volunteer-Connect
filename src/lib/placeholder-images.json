@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "community-garden",
+      "description": "Volunteers working in a community garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1621460249485-4e4f92c9de5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21tdW5pdHklMjBnYXJkZW58ZW58MHx8fHwxNzY5NzU1MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community garden"
+    },
+    {
+      "id": "beach-cleanup",
+      "description": "Group of volunteers cleaning a beach.",
+      "imageUrl": "https://images.unsplash.com/photo-1617358452135-3a5c75afeddf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiZWFjaCUyMGNsZWFudXB8ZW58MHx8fHwxNzY5NzQzOTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach cleanup"
+    },
+    {
+      "id": "animal-shelter",
+      "description": "A volunteer petting a dog at an animal shelter.",
+      "imageUrl": "https://images.unsplash.com/photo-1542715234-4bafcfc68bd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmltYWwlMjBzaGVsdGVyfGVufDB8fHx8MTc2OTc5MDc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal shelter"
+    },
+    {
+      "id": "tutoring-kids",
+      "description": "A volunteer tutoring a young student.",
+      "imageUrl": "https://images.unsplash.com/photo-1758685733940-b1c11d04f553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0dXRvcmluZyUyMGNoaWxkcmVufGVufDB8fHx8MTc2OTc5MDc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tutoring children"
+    },
+    {
+      "id": "health-fair",
+      "description": "Volunteers at a community health fair.",
+      "imageUrl": "https://images.unsplash.com/photo-1765902764002-d25c8bfab451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFsdGglMjBmYWlyfGVufDB8fHx8MTc2OTc5MDc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health fair"
+    },
+    {
+      "id": "food-bank",
+      "description": "Volunteers sorting food at a food bank.",
+      "imageUrl": "https://images.unsplash.com/photo-1615897570582-285ffe259530?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb29kJTIwYmFua3xlbnwwfHx8fDE3Njk3OTA3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food bank"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a volunteer named Alex Doe.",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk3NDY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "org-logo-1",
+      "description": "Logo for Green Earth Society.",
+      "imageUrl": "https://images.unsplash.com/photo-1662027044921-6febc57a0c53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuYXR1cmUlMjBsb2dvfGVufDB8fHx8MTc2OTc5MDc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature logo"
+    },
+    {
+      "id": "org-logo-2",
+      "description": "Logo for Paws & Claws.",
+      "imageUrl": "https://images.unsplash.com/photo-1683729748363-4622bd9f1e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmltYWwlMjBsb2dvfGVufDB8fHx8MTc2OTc5MDc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal logo"
+    },
+    {
+      "id": "org-logo-3",
+      "description": "Logo for Future Leaders.",
+      "imageUrl": "https://images.unsplash.com/photo-1762330918617-e135c98d40fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlZHVjYXRpb24lMjBsb2dvfGVufDB8fHx8MTc2OTc4ODkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "education logo"
+    },
+    {
+      "id": "org-logo-4",
+      "description": "Logo for Healthy Community.",
+      "imageUrl": "https://images.unsplash.com/photo-1760037034693-88d7db84158f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoJTIwbG9nb3xlbnwwfHx8fDE3Njk2ODc1MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health logo"
+    },
+    {
+      "id": "org-logo-5",
+      "description": "Logo for City Changers.",
+      "imageUrl": "https://images.unsplash.com/photo-1621675678961-777b17322aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwbG9nb3xlbnwwfHx8fDE3Njk3OTA3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city logo"
+    }
+  ]
 }
